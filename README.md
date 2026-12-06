@@ -95,6 +95,7 @@ Where to follow current NLP research:
 * [ACL Rolling Review](https://aclrollingreview.org/) - the rolling review process feeding ACL-affiliated venues.
 * [The Gradient](https://thegradient.pub/) - long-form essays on ML and NLP research.
 * [Visual NLP Paper Summaries](https://amitness.com/categories/#nlp) - illustrated summaries of recent papers.
+* [SpecStream](https://specstream.ai) : Live web search API, URL extraction, and 13.8M+ structured CSV datasets with source URLs for AI agents and data pipelines.
 
 ### Historical highlights
 
